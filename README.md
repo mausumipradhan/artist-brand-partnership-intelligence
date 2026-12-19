@@ -106,3 +106,16 @@ This is an independent speculative portfolio project created for educational and
 It is not authorised, commissioned, sponsored or endorsed by Chaar Diwaari, the artist's management, Red Bull or any other brand mentioned.
 
 No actual partnership or commercial agreement is implied.
+## Dashboard Preview
+
+### 1. Project Overview
+![Dashboard Overview](screenshots/overview.png)
+
+### 2. Brand Explorer
+![Brand Explorer](screenshots/brand-explorer.png)
+
+### 3. Compatibility Analytics
+![Compatibility Analytics](screenshots/compatibility-analytics.png)
+
+### 4. Top Brand Opportunities
+![Top Brand Opportunities](screenshots/top-opportunities.png)
