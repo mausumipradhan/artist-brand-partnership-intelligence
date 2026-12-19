@@ -112,7 +112,7 @@ No actual partnership or commercial agreement is implied.
 ![Dashboard Overview](screenshots/overview.png)
 
 ### 2. Brand Explorer
-![Brand Explorer](screenshots/brand-explorer.png)
+![Brand Explorer](screenshots/brand_explorer.png)
 
 ### 3. Compatibility Analytics
 ![Compatibility Analytics](screenshots/compatibility-analytics.png)
